@@ -22066,3 +22066,7 @@ msgstr "请输入整数秒数，{min} 到 {max}。"
 #: src/components/ai/advanced.tsx
 msgid "In seconds, {usual} unless you change it. A local model that has to load first may need longer."
 msgstr "单位为秒，默认 {usual}。需要先加载的本地模型可能需要更长时间。"
+
+#: src/components/ai/labels.ts
+msgid "Kept was restarting"
+msgstr "Kept 正在重启"

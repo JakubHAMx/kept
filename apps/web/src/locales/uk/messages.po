@@ -32459,3 +32459,7 @@ msgstr "Введіть ціле число секунд, від {min} до {max}
 #: src/components/ai/advanced.tsx
 msgid "In seconds, {usual} unless you change it. A local model that has to load first may need longer."
 msgstr "У секундах, {usual}, якщо не змінити. Локальній моделі, яку спершу треба завантажити, може знадобитися більше часу."
+
+#: src/components/ai/labels.ts
+msgid "Kept was restarting"
+msgstr "Kept перезапускався"

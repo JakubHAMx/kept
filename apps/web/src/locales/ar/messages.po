@@ -30472,3 +30472,7 @@ msgstr "أدخل عددًا صحيحًا من الثواني، من {min} إلى
 #: src/components/ai/advanced.tsx
 msgid "In seconds, {usual} unless you change it. A local model that has to load first may need longer."
 msgstr "بالثواني، {usual} ما لم تغيّرها. قد يحتاج نموذج محلي يُحمَّل أولًا إلى وقت أطول."
+
+#: src/components/ai/labels.ts
+msgid "Kept was restarting"
+msgstr "كان Kept يُعاد تشغيله"

@@ -30472,3 +30472,7 @@ msgstr "Saisissez un nombre entier de secondes, de {min} à {max}."
 #: src/components/ai/advanced.tsx
 msgid "In seconds, {usual} unless you change it. A local model that has to load first may need longer."
 msgstr "En secondes, {usual} sauf si vous le changez. Un modèle local qui doit d'abord se charger peut demander plus de temps."
+
+#: src/components/ai/labels.ts
+msgid "Kept was restarting"
+msgstr "Kept redémarrait"
